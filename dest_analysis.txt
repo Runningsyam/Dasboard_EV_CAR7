@@ -1,0 +1,107 @@
+Successfully loaded 15 destinations.
+
+
+Item 0: JomCharge - Jalan Uni Academia
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 32
+  pathPointsEco length: 16
+  pathPoints length: 32
+
+Item 1: Shell Recharge Samarahan
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 20
+  pathPointsEco length: 10
+  pathPoints length: 20
+
+Item 2: BMW Charging - Lorong Seladah
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 21
+  pathPointsEco length: 11
+  pathPoints length: 21
+
+Item 3: ChargeSINI - 24, Q5A
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 15
+  pathPointsEco length: 8
+  pathPoints length: 15
+
+Item 4: ChargeSINI - The Podium
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 37
+  pathPointsEco length: 20
+  pathPoints length: 37
+
+Item 5: ChargeSINI - Jalan Petanak
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 34
+  pathPointsEco length: 16
+  pathPoints length: 34
+
+Item 6: BMW Charging - Kuching
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 21
+  pathPointsEco length: 12
+  pathPoints length: 21
+
+Item 7: ChargeSINI - ZUS Coffee DT
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 19
+  pathPointsEco length: 10
+  pathPoints length: 19
+
+Item 8: BMW Destination - Jalan Sungai Tapang
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 23
+  pathPointsEco length: 11
+  pathPoints length: 23
+
+Item 9: JomCharge - 15, Jalan Bukit Mata Kuching
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 49
+  pathPointsEco length: 24
+  pathPoints length: 49
+
+Item 10: JomCharge - UNIMAS East Gate
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 42
+  pathPointsEco length: 20
+  pathPoints length: 42
+
+Item 11: Gentari - Samarahan Golf Club
+  Type: charger
+  All typical fields present.
+  pathPointsFast length: 34
+  pathPointsEco length: 38
+  pathPoints length: 34
+
+Item 12: UNIMAS PeTARY Library
+  Type: poi
+  All typical fields present.
+  pathPointsFast length: 9
+  pathPointsEco length: 5
+  pathPoints length: 9
+
+Item 13: Samarahan Lake Park
+  Type: poi
+  All typical fields present.
+  pathPointsFast length: 29
+  pathPointsEco length: 14
+  pathPoints length: 29
+
+Item 14: The Spring Shopping Mall
+  Type: poi
+  All typical fields present.
+  pathPointsFast length: 70
+  pathPointsEco length: 33
+  pathPoints length: 70
